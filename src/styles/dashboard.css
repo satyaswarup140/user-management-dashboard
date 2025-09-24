@@ -1,0 +1,50 @@
+.dashboard-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.dashboard-title {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.user-form input {
+  margin: 5px;
+  padding: 8px;
+}
+
+.user-form button {
+  margin: 5px;
+  padding: 8px 12px;
+  background: #007bff;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.user-table th {
+  background: #f0f0f0;
+}
+
+.pagination button {
+  margin: 5px;
+  padding: 5px 10px;
+}
+
+.pagination .active {
+  background: #007bff;
+  color: white;
+}
